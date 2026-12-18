@@ -1,0 +1,21 @@
+{
+  "name": "ironborn",
+  "version": "0.1.0",
+  "private": true,
+  "description": "IRONBORN - 3D Medieval Open World Action RPG",
+  "type": "module",
+  "scripts": {
+    "dev": "node server/dev.js",
+    "start": "node server/server.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "three": "^0.174.0",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
